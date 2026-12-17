@@ -14,3 +14,5 @@
 
 - Thời gian chính xác và tài khoản người dùng chỉnh sửa không được ghi nhận tự động trong dự án, vì vậy không thể khôi phục hồi tố. Các mốc trên ghi ngày đã biết và nêu rõ khi giờ cụ thể không có dữ liệu.
 - Các cập nhật sau này nên được ghi với thời gian thực tế, tài khoản/tên người thực hiện và mô tả thay đổi.
+
+| 2026-12-17 (giờ cụ thể không được lưu) | Codex / AI trợ lý | Thêm favicon SVG biểu tượng bát quái, khai báo icon cho tab trình duyệt và thiết bị Apple. |
